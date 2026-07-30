@@ -1,0 +1,9 @@
+This is the new branch in cse-A repository to do experiment 3 of DevOps lab.
+  #include<stdio.h>
+  int main ()
+  {
+  int a,b,c;
+  scanf("%d%d",&a,&b);
+  c=a+b;
+  printf("sum=%d",c);
+}
